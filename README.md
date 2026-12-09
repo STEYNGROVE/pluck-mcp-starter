@@ -26,7 +26,7 @@ codex mcp add pluck --url https://plucklive.com/api/mcp
 
 ## Observed live results, 2026-12-09
 
-Owner Termux curl calls initialized MCP 1.2.0 (protocol 2025-03-26), discovered 20 tools, extracted 550 words from prime8pixels in 119 ms reported latency, and received an SEO score of 62/C in 232 ms. [Selected actual JSON fields](evidence/2026-12-09.json). These observations came from curl, not the new Python wrapper, which still requires a live test.
+Owner Termux curl calls initialized MCP 1.2.0 (protocol 2025-03-26), discovered 20 tools, extracted 550 words from prime8pixels in 119 ms reported latency, and received an SEO score of 62/C in 232 ms. [Selected actual JSON fields](evidence/2026-12-09.json). These observations came from curl, not the new Python wrapper, which subsequently passed a live owner Termux run: 21 tools discovered, extraction 93 ms, SEO audit 73 ms. See [Python execution evidence](evidence/python-live-2026-12-09.json).
 
 ## Boundaries
 
