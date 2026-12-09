@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "testedCommit": "f4a62934147b8bd13dc929f14cc89bdde250d3eb",
+  "provenance": "Owner supplied Termux transcript; selected actual response fields",
+  "command": "python pluck_demo.py | tee live-test.log",
+  "server": "pluck-mcp",
+  "version": "1.2.0",
+  "protocol": "2025-03-26",
+  "toolsDiscovered": 21,
+  "extraction": {
+    "wordCount": 550,
+    "latencyMs": 93
+  },
+  "audit": {
+    "seoGeoScore": 62,
+    "grade": "C",
+    "latencyMs": 73,
+    "x402Endpoint": "https://plucklive.com/api/x402/seo-meta-audit"
+  },
+  "paymentSignaturesSupplied": 0
+}
