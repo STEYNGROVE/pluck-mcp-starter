@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "provenance": "Selected fields from owner-provided live Termux responses; not a fresh run of pluck_demo.py",
+  "initialize": {
+    "protocolVersion": "2025-03-26",
+    "serverInfo": {
+      "name": "pluck-mcp",
+      "version": "1.2.0"
+    }
+  },
+  "toolsDiscovered": 20,
+  "extraction": {
+    "url": "https://prime8pixels.pages.dev/",
+    "wordCount": 550,
+    "latencyMs": 119,
+    "x402Endpoint": "https://plucklive.com/api/x402/url-markdown"
+  },
+  "audit": {
+    "url": "https://prime8pixels.pages.dev/",
+    "seoGeoScore": 62,
+    "grade": "C",
+    "hasLlmsTxt": false,
+    "latencyMs": 232
+  }
+}
